@@ -195,10 +195,10 @@ install_deps()
 # Use fork with CUDA capabiltiy fix included
 http_archive(
     name = "rules_ml_toolchain",
-    sha256 = "e437448557fb0528a9a3b3dc9399465426eeaaae7101360983d6c1a56b7846ea",
-    strip_prefix = "rules_ml_toolchain-5859ea7c33f8c608e4d231e1f49417262867320a",
+    sha256 = "6658d7de358109d3472bc96e5f4a0d983fc80446120527e3bda70f0f97254363",
+    strip_prefix = "rules_ml_toolchain-f99b2df52f2a4c12bf19db25b0c89a4fca0d280b",
     urls = [
-        "https://github.com/andersensam/rules_ml_toolchain/archive/5859ea7c33f8c608e4d231e1f49417262867320a.tar.gz",
+        "https://github.com/andersensam/rules_ml_toolchain/archive/f99b2df52f2a4c12bf19db25b0c89a4fca0d280b.tar.gz",
     ],
 )
 
