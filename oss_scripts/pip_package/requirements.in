@@ -2,14 +2,20 @@
 absl-py>=1.0  # Python 3.10 issues.
 numpy==2.0.2; python_version=="3.9"
 numpy==2.1.3; python_version=="3.10"
-h5py==3.13.0;
+numpy>=2.5.2, <2.6.0; python_version>="3.15"
+h5py==3.13.0; python_version < "3.15"
+h5py==3.16.0; python_version >= "3.15"
 urllib3==2.5.0
 setuptools>=70.1  # bdist_wheel support.
 array-record==0.4.1; python_version == "3.9"
-array-record>=0.8.1; python_version >= "3.10"
+array-record>=0.8.1; python_version >= "3.10" and python_version < "3.15"
+array-record>=0.10.0; python_version >= "3.15"
+dm-tree==0.1.10; python_version >= "3.15"
 
-tensorflow==2.21.0
+tensorflow==2.21.0; python_version < "3.15"
+tensorflow>=2.21.0.3, <2.22; python_version >= "3.15"
 numpy
-protobuf
+protobuf>=6.31.1, <7.0; python_version >= "3.15"
+protobuf; python_version < "3.15"
 tensorflow-datasets
 tensorflow-metadata

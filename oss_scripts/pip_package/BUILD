@@ -12,6 +12,7 @@ compile_pip_requirements(
         "--allow-unsafe",
         "--build-isolation",
         "--rebuild",
+        "--find-links=https://storage.googleapis.com/axlearn-wheels/wheels.html",
     ],
     generate_hashes = True,
     requirements_in = "@release_or_nightly//:requirements.in",

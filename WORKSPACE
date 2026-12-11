@@ -143,6 +143,7 @@ python_init_repositories(
         "3.11": "//oss_scripts/pip_package:requirements_lock_3_11.txt",
         "3.12": "//oss_scripts/pip_package:requirements_lock_3_12.txt",
         "3.13": "//oss_scripts/pip_package:requirements_lock_3_13.txt",
+        "3.15": "//oss_scripts/pip_package:requirements_lock_3_15.txt",
     },
 )
 
@@ -210,6 +211,7 @@ load(
 cc_toolchain_deps()
 
 register_toolchains("@rules_ml_toolchain//cc:linux_x86_64_linux_x86_64")
+register_toolchains("@rules_ml_toolchain//cc:linux_aarch64_linux_aarch64")
 
 load(
     "@rules_ml_toolchain//gpu/cuda:cuda_json_init_repository.bzl",

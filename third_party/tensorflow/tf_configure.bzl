@@ -58,6 +58,9 @@ cc_library(
                 additive_build_content = tensorflow_annotation,
             ),
         },
+        extra_pip_args = [
+            "--find-links=https://storage.googleapis.com/axlearn-wheels/wheels.html",
+        ],
         python_interpreter_target = "@{}_host//:python".format(
             get_toolchain_name_per_python_version("python"),
         ),
