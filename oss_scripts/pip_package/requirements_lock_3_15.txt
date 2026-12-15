@@ -13,6 +13,7 @@ absl-py==2.5.1 \
     #   tensorflow-datasets
     #   tensorflow-metadata
 array-record==0.10.0 \
+    --hash=sha256:c1b6422b89f7d600f07ef6abca4d2cc243d0aff61f4df3266cf873f9085dba31 \
     --hash=sha256:c989180aca39b4a0762452092e99f5274bdac1126da164df41639938c9adc5e8 \
     --hash=sha256:df4c4a62d862840fe96157f4a0e4c9dd2295e9ef3ad4bca708d59a3b7b506314
     # via
@@ -205,7 +206,9 @@ charset-normalizer==3.5.3 \
     --hash=sha256:fd0341b9dea133d187d7c5a2cd7e21ae6449a7b68ea8c2454f9cf77def11ec1b
     # via requests
 dm-tree==0.1.10 \
-    --hash=sha256:fc031ae72ef8dd71d11dac91f4a9583757569b9e19782a0105a7a2b85b732600
+    --hash=sha256:3dc76bbe6c4bad91316788b0374b5103014fa7b278d691f46a327f0a1c7ec286 \
+    --hash=sha256:771c9654aa0f3ce65c140583901e2cc4adbf9eb845fac97cafa66c16d9e68ee5 \
+    --hash=sha256:8557cb2b94e1a1d32d6cab11caa5ecbd47258202870e1f5679263bf214e33029
     # via
     #   -r oss_scripts/pip_package/requirements.in
     #   tensorflow-datasets
@@ -307,7 +310,9 @@ grpcio==1.86.0 \
     --hash=sha256:ff1af6568b843f50109adffaefdc3349f6cc8a105aa9eac27d2dfc7901569919
     # via tensorflow
 h5py==3.16.0 \
-    --hash=sha256:0e442079dddad72dbeaa101e8c98110f725b2f4536ec3bf5baf6f692f5c2dda3
+    --hash=sha256:5135d9f68e69ee7f535960a0bdb848a530b2dbdb15db35bf7ac818b0b653dcac \
+    --hash=sha256:d9a1c573662d398852c1f65b759792354a9080a3490513c33c3c2657a1d4f777 \
+    --hash=sha256:ddcb358c82ff10f249e80691ef2da7a10daaf04888f4cd8356cba89138ccb04d
     # via
     #   -r oss_scripts/pip_package/requirements.in
     #   keras
