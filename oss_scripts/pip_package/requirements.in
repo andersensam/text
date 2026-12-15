@@ -9,7 +9,7 @@ urllib3==2.5.0
 setuptools>=70.1  # bdist_wheel support.
 array-record==0.4.1; python_version == "3.9"
 array-record>=0.8.1; python_version >= "3.10" and python_version < "3.15"
-array-record>=0.10.0; python_version >= "3.15"
+array-record==0.8.4.1; python_version >= "3.15"
 dm-tree==0.1.10; python_version >= "3.15"
 
 tensorflow==2.21.0; python_version < "3.15"

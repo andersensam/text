@@ -12,10 +12,10 @@ absl-py==2.5.1 \
     #   tensorflow
     #   tensorflow-datasets
     #   tensorflow-metadata
-array-record==0.10.0 \
-    --hash=sha256:c1b6422b89f7d600f07ef6abca4d2cc243d0aff61f4df3266cf873f9085dba31 \
-    --hash=sha256:c989180aca39b4a0762452092e99f5274bdac1126da164df41639938c9adc5e8 \
-    --hash=sha256:df4c4a62d862840fe96157f4a0e4c9dd2295e9ef3ad4bca708d59a3b7b506314
+array-record==0.8.4.1 \
+    --hash=sha256:201714801b01f8d4a266b52c97a4acd97911fbca913ef30879636d0cbc6c04e0 \
+    --hash=sha256:63cf6a1b752d8f8e4b6e150a436ea26f1e6f4a9db5f629d8407747fb64c6d643 \
+    --hash=sha256:689457f6a341bd30988002e67587408cf913a1253fd9130ce2bb65ba313458d3
     # via
     #   -r oss_scripts/pip_package/requirements.in
     #   tensorflow-datasets
