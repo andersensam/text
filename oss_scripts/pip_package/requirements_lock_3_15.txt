@@ -13,7 +13,8 @@ absl-py==2.5.1 \
     #   tensorflow-datasets
     #   tensorflow-metadata
 array-record==0.10.0 \
-    --hash=sha256:a18eab5f8bd3c053b7e907e8723385529eae2e08f0f7fc8f5e2a801658c43e68
+    --hash=sha256:c989180aca39b4a0762452092e99f5274bdac1126da164df41639938c9adc5e8 \
+    --hash=sha256:df4c4a62d862840fe96157f4a0e4c9dd2295e9ef3ad4bca708d59a3b7b506314
     # via
     #   -r oss_scripts/pip_package/requirements.in
     #   tensorflow-datasets
