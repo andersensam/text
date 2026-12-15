@@ -737,7 +737,9 @@ six==1.17.0 \
     #   promise
     #   tensorflow
 tensorflow==2.21.0.3 \
-    --hash=sha256:47f669944ecc8e4f9583b3d0a964e9b66a0cacc530eb7968d67a3e5318475fd8
+    --hash=sha256:68f021c54a39eeadeb91425deeb4d67368e7cf8c7736510b52cec01b3480bdcb \
+    --hash=sha256:b5bddc56e2c2e1a8b2d3884201699642f8ba9c7ad22b42d8315d1f5168e0f44f \
+    --hash=sha256:e627c36d163f83640bd05fb6e2546254fe7d610768f2c36434a673ab51b5c73d
     # via -r oss_scripts/pip_package/requirements.in
 tensorflow-datasets==4.9.10 \
     --hash=sha256:7ec065f0a628e28152b487ba9cbe72fa36d3854705d9f3abd04c6cf5d7a91527 \
