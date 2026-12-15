@@ -4,7 +4,7 @@ This is used for the generation of the dynamic libraries used for custom ops.
 See: http://github.com/tensorflow/custom-op
 """
 
-load("@python_version_repo//:py_version.bzl", "REQUIREMENTS_WITH_LOCAL_WHEELS")
+load("@python_version_repo//:py_version.bzl", "REQUIREMENTS_WITH_LOCAL_WHEELS", "WHEELS_INDEX_URL")
 load("@rules_python//python:pip.bzl", "package_annotation", "pip_parse")
 load(
     "@xla//third_party/py:python_init_toolchains.bzl",
@@ -59,7 +59,7 @@ cc_library(
             ),
         },
         extra_pip_args = [
-            "--find-links=https://storage.googleapis.com/axlearn-wheels/wheels.html",
+            "--find-links=" + WHEELS_INDEX_URL,
         ],
         python_interpreter_target = "@{}_host//:python".format(
             get_toolchain_name_per_python_version("python"),

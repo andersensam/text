@@ -1,6 +1,6 @@
 # Tools for building the TF.Text pip package.
 load("@rules_python//python:pip.bzl", "compile_pip_requirements")
-load("@python_version_repo//:py_version.bzl", "REQUIREMENTS")
+load("@python_version_repo//:py_version.bzl", "REQUIREMENTS", "WHEELS_INDEX_URL")
 
 package(default_visibility = ["//visibility:private"])
 
@@ -12,7 +12,7 @@ compile_pip_requirements(
         "--allow-unsafe",
         "--build-isolation",
         "--rebuild",
-        "--find-links=https://storage.googleapis.com/axlearn-wheels/wheels.html",
+        "--find-links=" + WHEELS_INDEX_URL,
     ],
     generate_hashes = True,
     requirements_in = "@release_or_nightly//:requirements.in",
